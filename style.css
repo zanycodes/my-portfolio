@@ -1,0 +1,357 @@
+/* ─── Reset ─────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ─── Base ───────────────────────────────────────────────── */
+:root {
+  --bg:      #f2f2f2;
+  --border:  #d2d2d0;
+  --text:    #1a1a18;
+  --muted:   #8c8c88;
+  --accent:  #0e0e0c;
+  --gap:     3rem;
+
+  --sans:    'Helvetica Neue', 'Inter', 'Arial', sans-serif;
+  --serif:   'Georgia', 'Times New Roman', serif;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 1rem;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ─── Shared section padding ─────────────────────────────── */
+.hero-inner,
+.section-inner {
+  padding: 0 var(--gap);
+}
+
+/* ─── Hero ───────────────────────────────────────────────── */
+#hero {
+  padding: 6rem 0 5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+/* Large sans-serif — primary identity */
+.name {
+  font-family: var(--sans);
+  font-size: clamp(3rem, 6.5vw, 5.5rem);
+  font-weight: 300;
+  letter-spacing: -0.04em;
+  line-height: 1.0;
+  color: var(--accent);
+  margin-bottom: 1.5rem;
+}
+
+/* Serif italic — small accent label */
+.discipline {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 0.8rem;
+  letter-spacing: 0.01em;
+  line-height: 1.4;
+  color: var(--muted);
+  margin-bottom: 2rem;
+}
+
+/* Clean sans — readable body-scale line */
+.tagline {
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 1.65;
+  color: var(--text);
+  max-width: 420px;
+}
+
+/* ─── Projects: section shell ────────────────────────────── */
+#projects {
+  padding: 0;
+  border-bottom: 1px solid var(--border);
+}
+
+/* ─── Projects: small running header ────────────────────── */
+.projects-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 1.75rem var(--gap);
+  border-bottom: 1px solid var(--border);
+}
+
+/* Serif italic — running accent number */
+.projects-top-num {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  line-height: 1;
+  color: var(--muted);
+}
+
+/* Sans — small section label */
+.projects-top-label {
+  font-family: var(--sans);
+  font-size: 0.62rem;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* ─── Projects: large title ──────────────────────────────── */
+.projects-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 1.25rem;
+  padding: 2.5rem var(--gap) 2rem;
+}
+
+/* Serif italic — small accent index */
+.projects-heading-num {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 0.78rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  line-height: 1;
+  color: var(--muted);
+  padding-bottom: 0.5rem;
+}
+
+/* Large sans-serif — dominant section title */
+.projects-heading-word {
+  font-family: var(--sans);
+  font-size: clamp(3.5rem, 9vw, 7.5rem);
+  font-weight: 300;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+  color: var(--accent);
+}
+
+/* ─── Projects: divider ──────────────────────────────────── */
+.projects-divider {
+  height: 1px;
+  background-color: var(--border);
+  margin: 0 var(--gap);
+}
+
+/* ─── Projects: list ─────────────────────────────────────── */
+.projects-list {
+  padding: 0 var(--gap);
+}
+
+/* ─── Projects: each row ─────────────────────────────────── */
+.project-row {
+  padding: 4rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+/* ─── Projects: two-column layer ─────────────────────────── */
+.project-columns {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 4rem;
+  margin-bottom: 2.5rem;
+}
+
+/* ─── Projects: left column ──────────────────────────────── */
+.project-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+  position: relative;
+  z-index: 1;
+  overflow: visible;
+}
+
+/* Serif italic — small accent category */
+.project-category {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 0.78rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: var(--muted);
+}
+
+/* Large sans-serif — project title, bleeds into image */
+.project-title {
+  font-family: var(--sans);
+  font-size: clamp(1.5rem, 2.8vw, 2.4rem);
+  font-weight: 300;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  color: var(--accent);
+  width: calc(100% + 240px);
+}
+
+/* ─── Projects: right column (image) ─────────────────────── */
+.project-right {
+  flex: 0 0 360px;
+  position: relative;
+  z-index: 0;
+}
+
+.project-image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background-color: #e4e4e2;
+  border: 1px solid var(--border);
+  position: relative;
+}
+
+.project-image::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(var(--border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-size: 100% 50%, 50% 100%;
+}
+
+/* ─── Projects: footer metadata layer ────────────────────── */
+.project-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 2rem;
+}
+
+/* Sans — small body-scale description */
+.project-desc {
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 1.6;
+  color: var(--muted);
+  max-width: 380px;
+}
+
+/* Sans — small uppercase link */
+.project-link {
+  font-family: var(--sans);
+  font-size: 0.62rem;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-decoration: none;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 2px;
+  white-space: nowrap;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.project-link:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+/* ─── About ──────────────────────────────────────────────── */
+#about {
+  padding: 6rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+/* Sans — body copy */
+.bio {
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  font-weight: 400;
+  letter-spacing: 0.005em;
+  line-height: 1.8;
+  color: var(--text);
+  max-width: 540px;
+}
+
+/* ─── Contact ────────────────────────────────────────────── */
+#contact {
+  padding: 5rem 0 7rem;
+}
+
+/* Sans — minimal email */
+.email-link {
+  font-family: var(--sans);
+  font-size: 0.65rem;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-decoration: none;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 3px;
+  display: inline-block;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.email-link:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+/* ─── Responsive ─────────────────────────────────────────── */
+@media (max-width: 900px) {
+  :root {
+    --gap: 2rem;
+  }
+
+  .project-columns {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .project-right {
+    flex: 0 0 auto;
+    width: 100%;
+  }
+
+  .project-footer {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .projects-heading-word {
+    font-size: clamp(2.8rem, 10vw, 4.5rem);
+  }
+}
+
+@media (max-width: 600px) {
+  #hero {
+    padding: 4rem 0;
+  }
+
+  .project-row {
+    padding: 3rem 0;
+  }
+
+  #about,
+  #contact {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+}
